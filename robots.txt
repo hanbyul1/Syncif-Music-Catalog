@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hanbyul1.github.io/Syncif-Music-Catalog/sitemap.xml
